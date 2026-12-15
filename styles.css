@@ -165,7 +165,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=city%20skyline%20at%20sunset%20with%20golden%20light%20reflection%20on%20water%20urban%20buildings%20modern%20metropolis&image_size=landscape_16_9') center/cover no-repeat;
+    background: #d99a3c url('assets/hero-bg.jpg') center/cover no-repeat;
     position: relative;
     overflow: hidden;
     padding-top: 60px;
